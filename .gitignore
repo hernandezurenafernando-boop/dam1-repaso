@@ -1,0 +1,16 @@
+# Java / IntelliJ / Maven
+*.class
+out/
+target/
+bin/
+.idea/
+*.iml
+
+# Configuración con contraseñas
+config.properties
+*.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
