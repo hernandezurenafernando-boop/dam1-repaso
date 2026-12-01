@@ -1,4 +1,4 @@
-public class E04Rectángulo {
+public class E04Rectangulo {
     public static void main(String[] args) {
         double base = 7.5;
         double altura = 3;
